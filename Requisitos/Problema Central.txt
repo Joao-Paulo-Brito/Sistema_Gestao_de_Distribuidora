@@ -1,0 +1,58 @@
+# Desafio de POO em C# — Sistema de Gestão de uma Distribuidora
+
+**Nível:** Médio  
+**Tecnologia:** C#  
+**Tipo:** Aplicação de console com armazenamento em memória.
+
+## Contexto do problema
+
+Você foi contratado por uma pequena distribuidora comercial que precisa modernizar seu processo de gerenciamento de produtos, clientes, estoque e pedidos.
+
+Atualmente, a empresa realiza esses controles manualmente, enfrentando problemas com informações duplicadas, dificuldade de consultar produtos disponíveis, erros no controle de estoque e falta de organização dos pedidos realizados pelos clientes.
+
+A direção da empresa solicitou o desenvolvimento de um sistema que centralize essas operações, permitindo que seus funcionários realizem os cadastros, consultas e movimentações necessárias para administrar o negócio.
+
+## Sua missão
+
+Desenvolva um sistema completo em C# que permita à distribuidora gerenciar suas operações, desde o cadastro de clientes e produtos até a criação, administração e finalização de pedidos.
+
+O sistema deverá controlar o estoque, calcular os valores dos pedidos, identificar clientes e produtos cadastrados e manter um histórico das operações realizadas.
+
+A aplicação deverá contemplar diferentes modalidades de pedidos, cada uma com suas particularidades, além de garantir que as operações respeitem as regras de funcionamento da empresa.
+
+## Requisitos técnicos obrigatórios
+
+O sistema deverá ser desenvolvido utilizando exclusivamente C# e Programação Orientada a Objetos, aplicando os conceitos estudados:
+
+- Classes, objetos e encapsulamento.
+- Herança e polimorfismo.
+- Tratamento de exceções.
+- Estruturas de dados e coleções do .NET.
+
+**Coleções obrigatórias:**
+- `HashSet<T>`
+- `Dictionary<TKey, TValue>`
+- `List<T>`
+
+Você também deverá implementar `Equals()` e `GetHashCode()` em entidades que serão utilizadas nas coleções, garantindo o funcionamento correto da comparação e identificação de objetos.
+
+## Restrições do projeto
+
+- Não utilizar banco de dados.
+- Não utilizar APIs ou serviços externos.
+- Não utilizar interface gráfica.
+- Não utilizar frameworks de desenvolvimento web.
+- Todos os dados deverão permanecer armazenados em memória durante a execução.
+
+## Entrega do projeto
+
+Ao final, você deverá entregar uma aplicação funcional, com menu interativo no console, capaz de atender às necessidades apresentadas pela empresa.
+
+O desenvolvimento deverá contemplar:
+
+1. Levantamento e documentação dos requisitos.
+2. Modelagem do sistema utilizando diagramas UML.
+3. Implementação completa em C#.
+4. Testes das funcionalidades e regras de negócio.
+
+**Objetivo final:** entregar um sistema organizado, funcional e desenvolvido com boas práticas de Programação Orientada a Objetos, demonstrando domínio das coleções do .NET e da utilização de igualdade e códigos hash em objetos personalizados.

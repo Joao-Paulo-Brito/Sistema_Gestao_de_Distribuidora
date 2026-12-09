@@ -1,0 +1,14 @@
+Levantamento de Requisitos
+
+Requisitos Funcionais:
+RF01: O sistema deve ter um sistema de cadastro de clientes, produtos e pedidos.
+RF02: O sistema deverá registrar e administrar os pedidos e seus respectivos produtos e quantidades.
+RF03: O usuário deve poder controlar as quantidades disponíveis do produto e suas movimentações, adicionando ou retirando quantidades se necessário.
+RF04: A funcionalidade de controle de estoque do produto deve ser feita após a consulta dos produtos pelo usuário.
+RF05: Os produtos devem ser separados por categoria.
+RF06: O usuário deve poder consultar produtos, pedidos e os itens dos pedidos
+RF07: O usuário deve poder consultar os itens de um pedido com as suas informações através do ID específico.
+RF08: O usuário deve poder cancelar um pedido se for necessário.
+RF09: O sistema não deve aceitar informações duplicadas.
+RF10: Cada Cliente, Produto e Pedido deve ter um ID incremental e calculado pelo sistema.
+RF11: O sistema deve apresentar um menu com opções para realizar cadastros, consultas, cancelamento do pedido e sair do sistema.

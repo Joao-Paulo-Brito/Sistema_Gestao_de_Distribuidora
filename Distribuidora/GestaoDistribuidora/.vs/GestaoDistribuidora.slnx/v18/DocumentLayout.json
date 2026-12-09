@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|c:\\users\\joaop\\onedrive\\\u00E1rea de trabalho\\curso c#\\exerc\u00EDcios\\exercicioscompletos\\sistema gest\u00E3o distribuidora\\distribuidora\\gestaodistribuidora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|c:\\users\\joaop\\onedrive\\\u00E1rea de trabalho\\curso c#\\exerc\u00EDcios\\exercicioscompletos\\sistema gest\u00E3o distribuidora\\distribuidora\\gestaodistribuidora\\entidades\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|solutionrelative:entidades\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|c:\\users\\joaop\\onedrive\\\u00E1rea de trabalho\\curso c#\\exerc\u00EDcios\\exercicioscompletos\\sistema gest\u00E3o distribuidora\\distribuidora\\gestaodistribuidora\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|solutionrelative:services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|c:\\users\\joaop\\onedrive\\\u00E1rea de trabalho\\curso c#\\exerc\u00EDcios\\exercicioscompletos\\sistema gest\u00E3o distribuidora\\distribuidora\\gestaodistribuidora\\entidades\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|solutionrelative:entidades\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|c:\\users\\joaop\\onedrive\\\u00E1rea de trabalho\\curso c#\\exerc\u00EDcios\\exercicioscompletos\\sistema gest\u00E3o distribuidora\\distribuidora\\gestaodistribuidora\\entidades\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|solutionrelative:entidades\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|c:\\users\\joaop\\onedrive\\\u00E1rea de trabalho\\curso c#\\exerc\u00EDcios\\exercicioscompletos\\sistema gest\u00E3o distribuidora\\distribuidora\\gestaodistribuidora\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E35369-3B5A-E027-9D70-465D7FCD2276}|GestaoDistribuidora.csproj|solutionrelative:entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T13:57:07.043Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Entidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "Entidades\\Cliente.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Entidades\\Cliente.cs",
+              "RelativeToolTip": "Entidades\\Cliente.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T13:58:15.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Entidades\\Produto.cs",
+              "RelativeDocumentMoniker": "Entidades\\Produto.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Entidades\\Produto.cs",
+              "RelativeToolTip": "Entidades\\Produto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwDYAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:05:01.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Entidades\\Pedido.cs",
+              "RelativeDocumentMoniker": "Entidades\\Pedido.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Entidades\\Pedido.cs",
+              "RelativeToolTip": "Entidades\\Pedido.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwBoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:05:17.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Services\\PedidoService.cs",
+              "RelativeDocumentMoniker": "Services\\PedidoService.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Services\\PedidoService.cs",
+              "RelativeToolTip": "Services\\PedidoService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:45:57.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Entidades\\ItemPedido.cs",
+              "RelativeDocumentMoniker": "Entidades\\ItemPedido.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Curso C#\\Exerc\u00EDcios\\ExerciciosCompletos\\Sistema Gest\u00E3o Distribuidora\\Distribuidora\\GestaoDistribuidora\\Entidades\\ItemPedido.cs",
+              "RelativeToolTip": "Entidades\\ItemPedido.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBkAAACbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:46:23.553Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

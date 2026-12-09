@@ -1,0 +1,15 @@
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\bin\Debug\net10.0\GestaoDistribuidora.exe
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\bin\Debug\net10.0\GestaoDistribuidora.deps.json
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\bin\Debug\net10.0\GestaoDistribuidora.runtimeconfig.json
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\bin\Debug\net10.0\GestaoDistribuidora.dll
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\bin\Debug\net10.0\GestaoDistribuidora.pdb
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\GestaoDistribuidora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\GestaoDistribuidora.AssemblyInfoInputs.cache
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\GestaoDistribuidora.AssemblyInfo.cs
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\GestaoDistribuidora.csproj.CoreCompileInputs.cache
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\GestaoDistribuidora.dll
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\refint\GestaoDistribuidora.dll
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\GestaoDistribuidora.pdb
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\GestaoDistribuidora.genruntimeconfig.cache
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\ref\GestaoDistribuidora.dll
+C:\Users\joaop\OneDrive\Área de Trabalho\Curso C#\Exercícios\ExerciciosCompletos\Sistema Gestão Distribuidora\Distribuidora\GestaoDistribuidora\obj\Debug\net10.0\GestaoDi.4D886380.Up2Date
